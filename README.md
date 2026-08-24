@@ -44,7 +44,7 @@ The dashboard provides insights into:
 
 ## 🖼️ Dashboard Preview
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](dashboard.jpg)
 
 ## 📁 Project Files
 
